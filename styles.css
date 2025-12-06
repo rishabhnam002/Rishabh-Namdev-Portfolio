@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+header {
+  background: #0a0a0a;
+  padding: 18px 26px;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid #222;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav h1 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #cfcfcf;
+  font-size: 15px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+nav ul li a:hover {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 26px;
+  margin-bottom: 14px;
+  color: #fff;
+  font-weight: 600;
+}
+
+section p {
+  margin-bottom: 10px;
+  color: #bfbfbf;
+}
+
+.contact-info p {
+  margin-bottom: 6px;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.project {
+  background: #0f0f0f;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1d1d1d;
+  margin-bottom: 22px;
+  transition: 0.25s;
+}
+
+.project:hover {
+  transform: translateY(-4px);
+  border-color: #fff;
+  box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+.project h3 {
+  color: #fff;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.project p {
+  color: #cfcfcf;
+}
+
+.education-item,
+.certificate {
+  background: #0f0f0f;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #1d1d1d;
+  margin-bottom: 18px;
+}
+
+.skills-section h3 {
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.skills-section ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-section ul li {
+  background: #1a1a1a;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #e0e0e0;
+  border: 1px solid #2a2a2a;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: #0a0a0a;
+  color: #c2c2c2;
+  margin-top: 35px;
+  border-top: 1px solid #222;
+}
